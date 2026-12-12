@@ -4,6 +4,43 @@
 
 Selected internal research results from NAI Cortex. These experiments are preliminary, task-specific and not independently reproduced. They do not establish general intelligence or superiority over conventional algorithms.
 
+## Latest release — NAI v10 Preview 2 (December 12, 2026)
+
+The supplied evaluation archive records a connected-memory intervention using 24 generated scenes, four seeds and nine paired probes per scene. Both arms received identical profiles, prompts and public evidence. The frozen pilot has 421,887 parameters.
+
+| Outcome | Connected | Disconnected |
+| --- | ---: | ---: |
+| Conflicting source | 24/24 | 24/24 |
+| Corrected link | 24/24 | 0/24 |
+| Corrected link after restart | 24/24 | 0/24 |
+| Corrected location after restart | 24/24 | 0/24 |
+| Hidden after restart | 24/24 | 24/24 |
+| Isolated hypothesis | 24/24 | 0/24 |
+| Learned phrase after restart | 24/24 | 0/24 |
+| Linked sighting | 24/24 | 0/24 |
+| Missing link | 24/24 | 0/24 |
+| **Total** | **216/216 (100%)** | **48/216 (22.22%)** |
+
+Expected provenance: 216/216. Median CPU query latency including profile read: 13.54 ms connected versus 7.19 ms disconnected (one Torch thread). Missing baseline answers cost less to produce. The packaged Linux CPU suite passed **602 tests** in 92.51 s. Earlier 96 attention rows and 300 fact rows matched Preview 1.
+
+### Preview 1 controls and regressions
+
+| Measure | Recorded outcome |
+| --- | --- |
+| Correct object selected | 96/96 full router, 30/96 signal removed, 24/96 first-candidate bypass |
+| Direct uncertainty ranking / deterministic rule | Both 96/96 |
+| In-memory focus latency | 2.08 ms median; direct ranking 0.18 ms median |
+| Phrase transfer after two confirmations | 24/24 learned; 0/24 untaught; 24/24 reversed queries abstained |
+| Persistence workload | 131 committed revisions in 1.67 s; 130 ticks |
+| Peak process RSS (including PyTorch) | 255.6 MiB |
+| Fact regression | 300/300, including 100/100 revisions; 300/300 abstained after zeroing learned weights |
+| Location-language regression | 120/120 belief predictions; 96/120 exact outputs; 0/120 with belief evidence removed |
+| Preview 1 software checks | 598 passed |
+
+The 216 probes are paired interventions within 24 episodes, not independent training runs. The task uses familiar templates, random bindings and a constrained grammar. Arbitration and abstention are engineered. This tests software integration and limited compositional transfer, not open-ended intelligence.
+
+[Preview 2 aggregate data](results/v10-preview2.json) · [Historical comparisons](HISTORICAL.md)
+
 ## Adaptive inspection and online learning
 
 | Experiment | Recorded result |
@@ -60,7 +97,7 @@ One CPU seed, 900 optimizer updates, identical batches. Shared-path-only had the
 ## Engineering verification
 
 - All 241 original weight entries survived migration exactly in a locally generated checkpoint matching the kit's 100M dimensions; the actual trained checkpoint was not verified.
-- Linux CPU test counts reported across updates: 565, 569 and most recently 598 passed. These are software checks, not reasoning scores.
+- Linux CPU test counts reported across updates: 565, 569 598 in Preview 1 and 602 in Preview 2. These are software checks, not reasoning scores.
 
 ## Data and limitations
 

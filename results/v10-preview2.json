@@ -1,0 +1,12 @@
+{
+ "release":"NAI v10 Preview 2",
+ "date":"2026-12-12",
+ "status":"recorded internal experiment; not independently reproduced",
+ "source":"NAI-All-Benchmarks-2026-12-12.zip",
+ "source_files":["BENCHMARKS-53885256edab.md","benchmark-f2250d66846f.json","previous-runtime-regression-335063a9d473.json","test-suite-feeae4f2e288.txt"],
+ "connected_memory":{"scenes":24,"seeds":[307,421,631,877],"probes_per_scene":9,"total":216,"frozen_pilot_parameters":421887,"connected_correct":216,"disconnected_correct":48,"provenance_correct":216,"median_query_ms":{"connected":13.5412895,"disconnected":7.191304},"torch_threads":1,"conditions":{"conflicting_source":[24,24],"corrected_link":[24,0],"corrected_link_after_restart":[24,0],"corrected_location_after_restart":[24,0],"hidden_after_restart":[24,24],"isolated_hypothesis":[24,0],"learned_phrase_after_restart":[24,0],"linked_sighting":[24,0],"missing_link":[24,0]}},
+ "software":{"linux_cpu_passed":602,"seconds":92.51,"preview1_passed":598},
+ "preview1":{"attention":{"trials":96,"full":96,"signal_removed":30,"first_candidate":24,"direct_ranking":96,"rule":96,"median_focus_ms":2.077584,"median_direct_ms":0.1792135},"phrase_transfer":{"learned":24,"untaught":0,"reversed_abstention":24,"total":24},"persistence":{"revisions":131,"seconds":1.669331,"ticks":130,"peak_process_rss_mib":255.6}},
+ "regressions":{"attention_rows_matched":96,"fact_rows_matched":300,"fact_correct":300,"corrections_correct":100,"zeroed_abstentions":300,"location_belief_correct":120,"exact_output":96,"evidence_off_exact":0,"language_total":120},
+ "limitations":"Paired probes within episodes; familiar templates and constrained grammar; no independent replication or general reasoning claim."
+}
