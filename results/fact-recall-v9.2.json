@@ -1,0 +1,21 @@
+{
+  "version": "v9.2",
+  "status": "archived internal results; not independently reproduced",
+  "task": "synthetic fact recall under supported wording",
+  "runs": [
+    {
+      "facts_taught": 300,
+      "correct_after_reload": 300,
+      "corrections_tested": 100,
+      "corrections_correct": 100,
+      "answers_recovered_after_ablation": 0
+    },
+    {
+      "facts_taught": 1200,
+      "correct_after_reload": 1200,
+      "corrections_tested": 400,
+      "corrections_correct": 400,
+      "answers_recovered_after_ablation": 0
+    }
+  ]
+}
