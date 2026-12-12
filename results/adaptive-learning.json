@@ -1,0 +1,14 @@
+{
+  "status": "project-supplied internal aggregates; not independently reproduced",
+  "inspection_decisions": {"correct":768,"total":768,"hidden_inspected":256,"hidden_total":256,"direct_correct":512,"direct_total":512},
+  "inspection_withheld":{"correct":64,"total":256,"reported_chance_percent":25},
+  "english_location_dialogue":{"current_correct":72,"v8_pilot_correct":8,"total":72},
+  "unfamiliar_places":{"tracking_correct":120,"exact_answer_correct":96,"total":120},
+  "online_learning":{"decisions_per_model":11520,"online":{"location_accuracy_percent":97.7,"inspection_percent":60.7},"frozen_v9":{"location_accuracy_percent":81.0,"inspection_percent":75.0}},
+  "cross_object_after_reload":{"correct":32,"total":32},
+  "uncertainty_ablation":{"trials_per_condition":96,"full_cortex":96,"signal_removed":30,"rule_baseline":96},
+  "fact_recall_latest":{"correct":300,"total":300,"corrections_included":100},
+  "history_training":{"paired_swaps":16,"isolated_both_correct":0,"history_both_correct":16,"seeds":1,"retrieval":false},
+  "cortex_v6_comparison":{"parameters_per_variant":347728,"optimizer_updates":900,"seeds":1,"assistant_target_tokens":165064,"heldout_windows_per_split":120,"variants":[{"name":"v5","validation_loss":3.9427,"test_loss":3.9171},{"name":"context_only","validation_loss":3.9445,"test_loss":3.9246},{"name":"shared_only","validation_loss":3.9158,"test_loss":3.9103},{"name":"v6","validation_loss":3.9224,"test_loss":3.9120}]},
+  "engineering":{"migration":{"entries_exact":241,"entries_total":241,"fixture":"locally generated checkpoint matching 100M dimensions; not original trained weights"},"linux_cpu_pass_counts":[565,569,598]}
+}
