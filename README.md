@@ -4,7 +4,22 @@
 
 Selected internal research results from NAI Cortex. These experiments are preliminary, task-specific and not independently reproduced. They do not establish general intelligence or superiority over conventional algorithms.
 
-## Latest release — NAI v10 Preview 2 (December 12, 2026)
+## Latest release — NAI v10 Preview 7 (December 13, 2026)
+
+**652 Linux CPU software tests passed.** Six previous v10 benchmarks reproduced 1,952 decision records, excluding timing fields.
+
+| Experiment | Comparison | Result |
+| --- | --- | --- |
+| P7 one verified mistake, source stays reliable | Default vs experimental orient | 76/96 vs 70/96 |
+| P7 one verified mistake, source becomes unreliable | Default vs experimental orient | 30/96 vs 46/96 |
+| P6 reliability reversal, only selected report verified | P5 vs P6 | 157/384 vs 263/384 |
+| P5 stable speakers | Neural vs disconnected | 59/64 vs 42/64 |
+| P4 corrected relationships | Live vs fixed target | 80/80 vs 16/80 |
+| P3 priority-aware attention | Connected vs disconnected | 128/128 vs 112/128 |
+
+Preview 7's experimental policy trades stable-source accuracy for better changed-source accuracy. Default choices matched Preview 6; surprise alone did not change its decisions. Simple comparators match several earlier tasks. See the full [Preview 7 report](PREVIEW7.md) and [machine-readable aggregates](results/v10-preview7.json).
+
+## Archived release — NAI v10 Preview 2 (December 12, 2026)
 
 The supplied evaluation archive records a connected-memory intervention using 24 generated scenes, four seeds and nine paired probes per scene. Both arms received identical profiles, prompts and public evidence. The frozen pilot has 421,887 parameters.
 
@@ -97,7 +112,7 @@ One CPU seed, 900 optimizer updates, identical batches. Shared-path-only had the
 ## Engineering verification
 
 - All 241 original weight entries survived migration exactly in a locally generated checkpoint matching the kit's 100M dimensions; the actual trained checkpoint was not verified.
-- Linux CPU test counts reported across updates: 565, 569 598 in Preview 1 and 602 in Preview 2. These are software checks, not reasoning scores.
+- Linux CPU test counts reported across updates: 565, 569, 598 in Preview 1, 602 in Preview 2, and 652 in Preview 7. These are software checks, not reasoning scores.
 
 ## Data and limitations
 

@@ -33,3 +33,6 @@ The weight migration check used a generated fixture matching the 100M kit dimens
 Source collection: NAI-All-Benchmarks-2026-12-12.zip. The manifest counts 850 distinct artifacts (309 distinct result/run reports), not 850 independent benchmarks. Historical editions and repeated regressions are kept distinct. Public summaries include selected aggregate measurements, not implementation source, datasets or private traces.
 
 The latest comparison uses 24 scenes across four seeds (307, 421, 631, 877), each with nine paired probes. Both arms share the frozen 421,887-parameter pilot; the disconnected control uses the earlier event-first/fact-fallback behavior. Exact supported location or abstention wordings are graded; unconstrained generation counts as unresolved. Provenance is scored separately. CPU latency includes profile reads; no energy or GPU efficiency claim follows. The earlier online-learning comparison's 97.7% and 60.7% are rounded outcomes-protocol neural-mixed results, not the on-policy condition. All results are supplied recorded experiments, not reruns or independent replication.
+
+## December 13 update
+The Preview 7 archive contains 971 distinct artifacts, including code, fixtures and logs. See [Preview 7](PREVIEW7.md) for the paired experiment, controls, timing scope and trade-off. No new experimental runs were executed for publication.
