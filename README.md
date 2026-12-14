@@ -4,7 +4,14 @@
 
 Selected internal research results from NAI Cortex. These experiments are preliminary, task-specific and not independently reproduced. They do not establish general intelligence or superiority over conventional algorithms.
 
-## Latest release — NAI v10 Preview 7 (December 13, 2026)
+## Latest release — Cortex v12 (14 December 2026)
+
+**743 software tests passed.** Structured learning experiments test retention, correction and resistance to misleading lessons. Fresh guarded batch: 192/192 before, during and after interference. Fresh sequential stream: 190/192 initially, 180/192 during wrong lessons and 192/192 after corrections. Residual interference remains.
+
+- [v12 evaluation and limitations](V12.md) · [JSON data](results/v12-release.json)
+- [v11 semantics and v10 final release](V11.md)
+
+## Archived release — NAI v10 Preview 7 (December 13, 2026)
 
 **652 Linux CPU software tests passed.** Six previous v10 benchmarks reproduced 1,952 decision records, excluding timing fields.
 

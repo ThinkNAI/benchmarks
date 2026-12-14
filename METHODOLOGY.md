@@ -36,3 +36,6 @@ The latest comparison uses 24 scenes across four seeds (307, 421, 631, 877), eac
 
 ## December 13 update
 The Preview 7 archive contains 971 distinct artifacts, including code, fixtures and logs. See [Preview 7](PREVIEW7.md) for the paired experiment, controls, timing scope and trade-off. No new experimental runs were executed for publication.
+
+## December 14 / v12 release
+V12 tests bounded local property learning on synthetic CPU tasks. See V12.md for support, reserved-check and held-out splits, intervention controls and sequential interference. V11.md records semantic and v10 final-release results. These are recorded aggregates, not independent replication.
